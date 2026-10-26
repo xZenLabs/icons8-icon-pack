@@ -22,6 +22,7 @@ SVG = b'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48"><path d="M0 
 class BuildPacksTest(unittest.TestCase):
     def test_icons8_variants_preserve_lookup_names_and_build_aliases(self):
         required = set("""
+            edit filter sort font paint_palette trash footnote pin return return_old
             library archive tab_folder tab_manga tab_news book.opened tab_history
             star.empty tab_collections tab_authors tab_series tab_translate tab_tags
             tab_to_be_read home appbar.search tab_stats tab_exit tab_left tab_right
@@ -44,16 +45,17 @@ class BuildPacksTest(unittest.TestCase):
             settings_bug sort sort_asc sort_desc sources star star.filled sync_off theme
             title uninstall unverified update upgrade utility verified wallabag wallpaper zen zenpm
         """.split())
+        expected_counts = {"Icons8 Colour": 327, "Icons8 Mono": 320}
         with tempfile.TemporaryDirectory() as temporary:
             output = Path(temporary)
             packs = list(builder.pack_sources(builder.ROOT, output))
-            self.assertEqual({pack.name for pack, _ in packs}, {"Icons8 Colour", "Icons8 Mono"})
+            self.assertEqual({pack.name for pack, _ in packs}, set(expected_counts))
             for pack, directories in packs:
                 with self.subTest(pack=pack):
                     paths = [path for directory in directories for path in directory.rglob("*.svg")]
                     sources = {path.name: path for path in paths}
                     self.assertEqual(len(sources), len(paths))
-                    self.assertEqual(len(sources), 244)
+                    self.assertEqual(len(sources), expected_counts[pack.name])
                     self.assertFalse(list(pack.rglob("pack.lua")))
                     metadata = json.loads((pack / "pack.json").read_text())
                     self.assertIn("Icons8", metadata["name"])
@@ -69,7 +71,7 @@ class BuildPacksTest(unittest.TestCase):
                         names = {Path(name).stem for name in archive.namelist()
                                  if name.endswith(".svg")}
                         self.assertFalse(required - names, sorted(required - names))
-                        self.assertEqual(len(names), 244)
+                        self.assertEqual(len(names), expected_counts[pack.name])
                         self.assertFalse({"quick_cloud", "quick_zen", "quick_streak"} & names)
                         self.assertFalse(any(name.endswith(".lua") for name in archive.namelist()))
                         self.assertEqual(len(archive.namelist()), len(set(archive.namelist())))
