@@ -217,11 +217,22 @@ from [koreader](#koreader).
 
 | Lookup filename | Icons8 Colour | Icons8 Mono |
 |---|---|---|
+| `annotations.svg` | [SVG](Icons8%20Colour/reader/annotations.svg) | [SVG](Icons8%20Mono/reader/annotations.svg) |
+| `bookmark_outline.svg` | [SVG](Icons8%20Colour/reader/bookmark_outline.svg) | [SVG](Icons8%20Mono/reader/bookmark_outline.svg) |
+| `bookmark_remove.svg` | [SVG](Icons8%20Colour/reader/bookmark_remove.svg) | [SVG](Icons8%20Mono/reader/bookmark_remove.svg) |
 | `coverflow.svg` | [SVG](Icons8%20Colour/reader/coverflow.svg) | [SVG](Icons8%20Mono/reader/coverflow.svg) |
+| `document.svg` | [SVG](Icons8%20Colour/reader/document.svg) | [SVG](Icons8%20Mono/reader/document.svg) |
 | `footnote.svg` | [SVG](Icons8%20Colour/reader/footnote.svg) | [SVG](Icons8%20Mono/reader/footnote.svg) |
+| `fullscreen.svg` | [SVG](Icons8%20Colour/reader/fullscreen.svg) | [SVG](Icons8%20Mono/reader/fullscreen.svg) |
+| `fullscreen_exit.svg` | [SVG](Icons8%20Colour/reader/fullscreen_exit.svg) | [SVG](Icons8%20Mono/reader/fullscreen_exit.svg) |
 | `grid.svg` | [SVG](Icons8%20Colour/reader/grid.svg) | [SVG](Icons8%20Mono/reader/grid.svg) |
 | `grid_slide.svg` | [SVG](Icons8%20Colour/reader/grid_slide.svg) | [SVG](Icons8%20Mono/reader/grid_slide.svg) |
+| `history.svg` | [SVG](Icons8%20Colour/reader/history.svg) | [SVG](Icons8%20Mono/reader/history.svg) |
+| `moon_outline.svg` | [SVG](Icons8%20Colour/reader/moon_outline.svg) | [SVG](Icons8%20Mono/reader/moon_outline.svg) |
+| `page.svg` | [SVG](Icons8%20Colour/reader/page.svg) | [SVG](Icons8%20Mono/reader/page.svg) |
 | `pin.svg` | [SVG](Icons8%20Colour/reader/pin.svg) | [SVG](Icons8%20Mono/reader/pin.svg) |
+| `pin_remove.svg` | [SVG](Icons8%20Colour/reader/pin_remove.svg) | [SVG](Icons8%20Mono/reader/pin_remove.svg) |
+| `profiles.svg` | [SVG](Icons8%20Colour/reader/profiles.svg) | [SVG](Icons8%20Mono/reader/profiles.svg) |
 | `return.svg` | [SVG](Icons8%20Colour/reader/return.svg) | [SVG](Icons8%20Mono/reader/return.svg) |
 | `return_old.svg` | [SVG](Icons8%20Colour/reader/return_old.svg) | [SVG](Icons8%20Mono/reader/return_old.svg) |
 | `tab_vocab.svg` | [SVG](Icons8%20Colour/reader/tab_vocab.svg) | [SVG](Icons8%20Mono/reader/tab_vocab.svg) |
@@ -259,11 +270,13 @@ ZenOS settings menu rows, mirroring ZenOS's bundled `settings_*` lookups.
 
 | Lookup filename | Icons8 Colour | Icons8 Mono |
 |---|---|---|
+| `settings_account_outline.svg` | [SVG](Icons8%20Colour/settings/settings_account_outline.svg) | [SVG](Icons8%20Mono/settings/settings_account_outline.svg) |
 | `settings_archive_outline.svg` | [SVG](Icons8%20Colour/settings/settings_archive_outline.svg) | [SVG](Icons8%20Mono/settings/settings_archive_outline.svg) |
 | `settings_arrow_up_circle_outline.svg` | [SVG](Icons8%20Colour/settings/settings_arrow_up_circle_outline.svg) | [SVG](Icons8%20Mono/settings/settings_arrow_up_circle_outline.svg) |
 | `settings_backup_restore.svg` | [SVG](Icons8%20Colour/settings/settings_backup_restore.svg) | [SVG](Icons8%20Mono/settings/settings_backup_restore.svg) |
 | `settings_battery_70.svg` | [SVG](Icons8%20Colour/settings/settings_battery_70.svg) | [SVG](Icons8%20Mono/settings/settings_battery_70.svg) |
 | `settings_bluetooth.svg` | [SVG](Icons8%20Colour/settings/settings_bluetooth.svg) | [SVG](Icons8%20Mono/settings/settings_bluetooth.svg) |
+| `settings_book.svg` | [SVG](Icons8%20Colour/settings/settings_book.svg) | [SVG](Icons8%20Mono/settings/settings_book.svg) |
 | `settings_book_check.svg` | [SVG](Icons8%20Colour/settings/settings_book_check.svg) | — |
 | `settings_book_cog_outline.svg` | [SVG](Icons8%20Colour/settings/settings_book_cog_outline.svg) | [SVG](Icons8%20Mono/settings/settings_book_cog_outline.svg) |
 | `settings_book_multiple_outline.svg` | [SVG](Icons8%20Colour/settings/settings_book_multiple_outline.svg) | [SVG](Icons8%20Mono/settings/settings_book_multiple_outline.svg) |
@@ -272,19 +285,25 @@ ZenOS settings menu rows, mirroring ZenOS's bundled `settings_*` lookups.
 | `settings_brush.svg` | [SVG](Icons8%20Colour/settings/settings_brush.svg) | [SVG](Icons8%20Mono/settings/settings_brush.svg) |
 | `settings_calendar_month_outline.svg` | [SVG](Icons8%20Colour/settings/settings_calendar_month_outline.svg) | [SVG](Icons8%20Mono/settings/settings_calendar_month_outline.svg) |
 | `settings_chart_line.svg` | [SVG](Icons8%20Colour/settings/settings_chart_line.svg) | [SVG](Icons8%20Mono/settings/settings_chart_line.svg) |
+| `settings_check.svg` | [SVG](Icons8%20Colour/settings/settings_check.svg) | [SVG](Icons8%20Mono/settings/settings_check.svg) |
 | `settings_chip.svg` | [SVG](Icons8%20Colour/settings/settings_chip.svg) | [SVG](Icons8%20Mono/settings/settings_chip.svg) |
 | `settings_clipboard_play_outline.svg` | [SVG](Icons8%20Colour/settings/settings_clipboard_play_outline.svg) | [SVG](Icons8%20Mono/settings/settings_clipboard_play_outline.svg) |
 | `settings_clock_outline.svg` | [SVG](Icons8%20Colour/settings/settings_clock_outline.svg) | [SVG](Icons8%20Mono/settings/settings_clock_outline.svg) |
 | `settings_cloud_download_outline.svg` | [SVG](Icons8%20Colour/settings/settings_cloud_download_outline.svg) | [SVG](Icons8%20Mono/settings/settings_cloud_download_outline.svg) |
 | `settings_cog.svg` | [SVG](Icons8%20Colour/settings/settings_cog.svg) | [SVG](Icons8%20Mono/settings/settings_cog.svg) |
+| `settings_content_copy.svg` | [SVG](Icons8%20Colour/settings/settings_content_copy.svg) | [SVG](Icons8%20Mono/settings/settings_content_copy.svg) |
+| `settings_content_cut.svg` | [SVG](Icons8%20Colour/settings/settings_content_cut.svg) | [SVG](Icons8%20Mono/settings/settings_content_cut.svg) |
+| `settings_content_paste.svg` | [SVG](Icons8%20Colour/settings/settings_content_paste.svg) | [SVG](Icons8%20Mono/settings/settings_content_paste.svg) |
 | `settings_content_save.svg` | [SVG](Icons8%20Colour/settings/settings_content_save.svg) | — |
 | `settings_cursor_move.svg` | [SVG](Icons8%20Colour/settings/settings_cursor_move.svg) | [SVG](Icons8%20Mono/settings/settings_cursor_move.svg) |
 | `settings_delete_outline.svg` | [SVG](Icons8%20Colour/settings/settings_delete_outline.svg) | [SVG](Icons8%20Mono/settings/settings_delete_outline.svg) |
 | `settings_division.svg` | [SVG](Icons8%20Colour/settings/settings_division.svg) | [SVG](Icons8%20Mono/settings/settings_division.svg) |
 | `settings_dock_bottom.svg` | [SVG](Icons8%20Colour/settings/settings_dock_bottom.svg) | — |
 | `settings_dots_grid.svg` | [SVG](Icons8%20Colour/settings/settings_dots_grid.svg) | [SVG](Icons8%20Mono/settings/settings_dots_grid.svg) |
+| `settings_download.svg` | [SVG](Icons8%20Colour/settings/settings_download.svg) | [SVG](Icons8%20Mono/settings/settings_download.svg) |
 | `settings_drag_horizontal_variant.svg` | [SVG](Icons8%20Colour/settings/settings_drag_horizontal_variant.svg) | — |
 | `settings_draw_pen.svg` | [SVG](Icons8%20Colour/settings/settings_draw_pen.svg) | [SVG](Icons8%20Mono/settings/settings_draw_pen.svg) |
+| `settings_file_outline.svg` | [SVG](Icons8%20Colour/settings/settings_file_outline.svg) | [SVG](Icons8%20Mono/settings/settings_file_outline.svg) |
 | `settings_file_tree.svg` | [SVG](Icons8%20Colour/settings/settings_file_tree.svg) | [SVG](Icons8%20Mono/settings/settings_file_tree.svg) |
 | `settings_flash.svg` | [SVG](Icons8%20Colour/settings/settings_flash.svg) | [SVG](Icons8%20Mono/settings/settings_flash.svg) |
 | `settings_folder_home_outline.svg` | [SVG](Icons8%20Colour/settings/settings_folder_home_outline.svg) | — |
@@ -292,12 +311,14 @@ ZenOS settings menu rows, mirroring ZenOS's bundled `settings_*` lookups.
 | `settings_folder_outline.svg` | [SVG](Icons8%20Colour/settings/settings_folder_outline.svg) | [SVG](Icons8%20Mono/settings/settings_folder_outline.svg) |
 | `settings_folder_plus_outline.svg` | [SVG](Icons8%20Colour/settings/settings_folder_plus_outline.svg) | [SVG](Icons8%20Mono/settings/settings_folder_plus_outline.svg) |
 | `settings_format_horizontal_align_center.svg` | [SVG](Icons8%20Colour/settings/settings_format_horizontal_align_center.svg) | [SVG](Icons8%20Mono/settings/settings_format_horizontal_align_center.svg) |
+| `settings_format_list_bulleted.svg` | [SVG](Icons8%20Colour/settings/settings_format_list_bulleted.svg) | [SVG](Icons8%20Mono/settings/settings_format_list_bulleted.svg) |
 | `settings_format_underline.svg` | [SVG](Icons8%20Colour/settings/settings_format_underline.svg) | [SVG](Icons8%20Mono/settings/settings_format_underline.svg) |
 | `settings_gesture_double_tap.svg` | [SVG](Icons8%20Colour/settings/settings_gesture_double_tap.svg) | — |
 | `settings_gesture_swipe_down.svg` | [SVG](Icons8%20Colour/settings/settings_gesture_swipe_down.svg) | [SVG](Icons8%20Mono/settings/settings_gesture_swipe_down.svg) |
 | `settings_gesture_swipe_up.svg` | [SVG](Icons8%20Colour/settings/settings_gesture_swipe_up.svg) | [SVG](Icons8%20Mono/settings/settings_gesture_swipe_up.svg) |
 | `settings_grid_large.svg` | [SVG](Icons8%20Colour/settings/settings_grid_large.svg) | [SVG](Icons8%20Mono/settings/settings_grid_large.svg) |
 | `settings_harddisk.svg` | [SVG](Icons8%20Colour/settings/settings_harddisk.svg) | [SVG](Icons8%20Mono/settings/settings_harddisk.svg) |
+| `settings_history.svg` | [SVG](Icons8%20Colour/settings/settings_history.svg) | [SVG](Icons8%20Mono/settings/settings_history.svg) |
 | `settings_home_variant.svg` | [SVG](Icons8%20Colour/settings/settings_home_variant.svg) | [SVG](Icons8%20Mono/settings/settings_home_variant.svg) |
 | `settings_image_filter_hdr.svg` | [SVG](Icons8%20Colour/settings/settings_image_filter_hdr.svg) | [SVG](Icons8%20Mono/settings/settings_image_filter_hdr.svg) |
 | `settings_image_multiple_outline.svg` | [SVG](Icons8%20Colour/settings/settings_image_multiple_outline.svg) | [SVG](Icons8%20Mono/settings/settings_image_multiple_outline.svg) |
@@ -307,18 +328,26 @@ ZenOS settings menu rows, mirroring ZenOS's bundled `settings_*` lookups.
 | `settings_magnify.svg` | [SVG](Icons8%20Colour/settings/settings_magnify.svg) | [SVG](Icons8%20Mono/settings/settings_magnify.svg) |
 | `settings_memory.svg` | [SVG](Icons8%20Colour/settings/settings_memory.svg) | [SVG](Icons8%20Mono/settings/settings_memory.svg) |
 | `settings_menu.svg` | [SVG](Icons8%20Colour/settings/settings_menu.svg) | [SVG](Icons8%20Mono/settings/settings_menu.svg) |
+| `settings_note_plus_outline.svg` | [SVG](Icons8%20Colour/settings/settings_note_plus_outline.svg) | [SVG](Icons8%20Mono/settings/settings_note_plus_outline.svg) |
 | `settings_palette.svg` | [SVG](Icons8%20Colour/settings/settings_palette.svg) | [SVG](Icons8%20Mono/settings/settings_palette.svg) |
 | `settings_pan_horizontal.svg` | [SVG](Icons8%20Colour/settings/settings_pan_horizontal.svg) | [SVG](Icons8%20Mono/settings/settings_pan_horizontal.svg) |
+| `settings_pencil_outline.svg` | [SVG](Icons8%20Colour/settings/settings_pencil_outline.svg) | [SVG](Icons8%20Mono/settings/settings_pencil_outline.svg) |
 | `settings_play.svg` | [SVG](Icons8%20Colour/settings/settings_play.svg) | [SVG](Icons8%20Mono/settings/settings_play.svg) |
 | `settings_power_plug.svg` | [SVG](Icons8%20Colour/settings/settings_power_plug.svg) | [SVG](Icons8%20Mono/settings/settings_power_plug.svg) |
 | `settings_receipt_outline.svg` | [SVG](Icons8%20Colour/settings/settings_receipt_outline.svg) | [SVG](Icons8%20Mono/settings/settings_receipt_outline.svg) |
 | `settings_refresh.svg` | [SVG](Icons8%20Colour/settings/settings_refresh.svg) | [SVG](Icons8%20Mono/settings/settings_refresh.svg) |
 | `settings_restart.svg` | [SVG](Icons8%20Colour/settings/settings_restart.svg) | [SVG](Icons8%20Mono/settings/settings_restart.svg) |
+| `settings_restore.svg` | [SVG](Icons8%20Colour/settings/settings_restore.svg) | [SVG](Icons8%20Mono/settings/settings_restore.svg) |
+| `settings_selection.svg` | [SVG](Icons8%20Colour/settings/settings_selection.svg) | [SVG](Icons8%20Mono/settings/settings_selection.svg) |
 | `settings_sleep.svg` | [SVG](Icons8%20Colour/settings/settings_sleep.svg) | [SVG](Icons8%20Mono/settings/settings_sleep.svg) |
+| `settings_sort_alphabetical_ascending.svg` | [SVG](Icons8%20Colour/settings/settings_sort_alphabetical_ascending.svg) | [SVG](Icons8%20Mono/settings/settings_sort_alphabetical_ascending.svg) |
+| `settings_sort_alphabetical_descending.svg` | [SVG](Icons8%20Colour/settings/settings_sort_alphabetical_descending.svg) | [SVG](Icons8%20Mono/settings/settings_sort_alphabetical_descending.svg) |
 | `settings_sort_alphabetical_variant.svg` | [SVG](Icons8%20Colour/settings/settings_sort_alphabetical_variant.svg) | [SVG](Icons8%20Mono/settings/settings_sort_alphabetical_variant.svg) |
 | `settings_sort_variant.svg` | [SVG](Icons8%20Colour/settings/settings_sort_variant.svg) | [SVG](Icons8%20Mono/settings/settings_sort_variant.svg) |
 | `settings_square_edit_outline.svg` | [SVG](Icons8%20Colour/settings/settings_square_edit_outline.svg) | [SVG](Icons8%20Mono/settings/settings_square_edit_outline.svg) |
 | `settings_star.svg` | [SVG](Icons8%20Colour/settings/settings_star.svg) | [SVG](Icons8%20Mono/settings/settings_star.svg) |
+| `settings_star_outline.svg` | [SVG](Icons8%20Colour/settings/settings_star_outline.svg) | [SVG](Icons8%20Mono/settings/settings_star_outline.svg) |
+| `settings_sync.svg` | [SVG](Icons8%20Colour/settings/settings_sync.svg) | [SVG](Icons8%20Mono/settings/settings_sync.svg) |
 | `settings_table_row.svg` | [SVG](Icons8%20Colour/settings/settings_table_row.svg) | [SVG](Icons8%20Mono/settings/settings_table_row.svg) |
 | `settings_tag.svg` | [SVG](Icons8%20Colour/settings/settings_tag.svg) | [SVG](Icons8%20Mono/settings/settings_tag.svg) |
 | `settings_tag_multiple_outline.svg` | [SVG](Icons8%20Colour/settings/settings_tag_multiple_outline.svg) | [SVG](Icons8%20Mono/settings/settings_tag_multiple_outline.svg) |
