@@ -360,6 +360,7 @@ Icons8 Colour,wifi.secure.50.svg,https://github.com/xZenLabs/icons8-icon-pack,Ze
 Icons8 Colour,wifi.secure.75.svg,https://github.com/xZenLabs/icons8-icon-pack,ZenLabs supplementary Wi-Fi arcs with signal-level and security variants.
 Icons8 Colour,wifi.svg,https://github.com/xZenLabs/icons8-icon-pack,ZenLabs supplementary Wi-Fi arcs with signal-level and security variants.
 Icons8 Colour,zen.svg,https://github.com/xZenLabs/icons8-icon-pack,ZenLabs supplementary ZenPM symbol using the Icons8 palette and outline weight.
+Icons8 Colour,zenfm.svg,https://github.com/icons8/flat-color-icons/blob/1bf90d5ff118bc6690120ff9fdfe234565b7e414/svg/folder.svg,"Original SVG, renamed for icon lookup."
 Icons8 Colour,zenpm.svg,https://github.com/icons8/flat-color-icons/blob/1bf90d5ff118bc6690120ff9fdfe234565b7e414/svg/package.svg,"Original SVG, renamed for ZenPM lookup."
 Icons8 Colour,zoom.column.svg,https://github.com/icons8/windows-10-icons/blob/bb4b59b3cf8fd21b76ea21a45d4a23b497ef3df0/svg/production/resize_vertical.svg,Recoloured native outline glyph for Colour pack.
 Icons8 Colour,zoom.page.svg,https://github.com/icons8/flat-color-icons/blob/1bf90d5ff118bc6690120ff9fdfe234565b7e414/svg/expand.svg,"Original SVG, renamed for icon lookup."
@@ -718,6 +719,7 @@ Icons8 Mono,wifi.secure.50.svg,https://github.com/xZenLabs/icons8-icon-pack,ZenL
 Icons8 Mono,wifi.secure.75.svg,https://github.com/xZenLabs/icons8-icon-pack,ZenLabs supplementary Wi-Fi arcs with signal-level and security variants.
 Icons8 Mono,wifi.svg,https://github.com/xZenLabs/icons8-icon-pack,ZenLabs supplementary Wi-Fi arcs with signal-level and security variants.
 Icons8 Mono,zen.svg,https://github.com/xZenLabs/icons8-icon-pack,ZenLabs supplementary ZenPM symbol using the Icons8 palette and outline weight.
+Icons8 Mono,zenfm.svg,https://github.com/icons8/windows-10-icons/blob/bb4b59b3cf8fd21b76ea21a45d4a23b497ef3df0/svg/production/folder.svg,"Original SVG, renamed for icon lookup."
 Icons8 Mono,zenpm.svg,https://github.com/icons8/windows-10-icons/blob/bb4b59b3cf8fd21b76ea21a45d4a23b497ef3df0/svg/production/box.svg,"Original SVG, renamed for ZenPM lookup."
 Icons8 Mono,zoom.column.svg,https://github.com/icons8/windows-10-icons/blob/bb4b59b3cf8fd21b76ea21a45d4a23b497ef3df0/svg/production/resize_vertical.svg,"Original SVG, renamed for icon lookup."
 Icons8 Mono,zoom.page.svg,https://github.com/icons8/windows-10-icons/blob/bb4b59b3cf8fd21b76ea21a45d4a23b497ef3df0/svg/production/resize_four_directions.svg,"Original SVG, renamed for icon lookup."
