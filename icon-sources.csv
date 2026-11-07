@@ -201,12 +201,15 @@ Icons8 Colour,settings_book_check.svg,https://github.com/icons8/flat-color-icons
 Icons8 Colour,settings_book_cog_outline.svg,https://github.com/icons8/flat-color-icons/blob/1bf90d5ff118bc6690120ff9fdfe234565b7e414/svg/reading.svg,"Original SVG, renamed for ZenOS settings lookup."
 Icons8 Colour,settings_book_multiple_outline.svg,https://github.com/icons8/flat-color-icons/blob/1bf90d5ff118bc6690120ff9fdfe234565b7e414/svg/address_book.svg,Adapted book covers into a horizontal stack of three books.
 Icons8 Colour,settings_book_open_variant.svg,https://github.com/icons8/flat-color-icons/blob/1bf90d5ff118bc6690120ff9fdfe234565b7e414/svg/reading.svg,Extracted open book; removed reader and centred pages.
+Icons8 Colour,settings_book_outline.svg,https://github.com/icons8/flat-color-icons/blob/1bf90d5ff118bc6690120ff9fdfe234565b7e414/svg/address_book.svg,Removed contact symbol; added page lines and outline counterpart.
 Icons8 Colour,settings_bookshelf.svg,https://github.com/icons8/flat-color-icons/blob/1bf90d5ff118bc6690120ff9fdfe234565b7e414/svg/address_book.svg,Adapted book covers into three upright books on a shelf.
 Icons8 Colour,settings_brush.svg,https://github.com/icons8/windows-10-icons/blob/bb4b59b3cf8fd21b76ea21a45d4a23b497ef3df0/svg/production/brush.svg,Recoloured native outline glyph for Colour pack.
 Icons8 Colour,settings_bug.svg,https://github.com/xZenLabs/icons8-icon-pack,ZenLabs supplementary ZenPM symbol using the Icons8 palette and outline weight.
 Icons8 Colour,settings_calendar_month_outline.svg,https://github.com/icons8/flat-color-icons/blob/1bf90d5ff118bc6690120ff9fdfe234565b7e414/svg/planner.svg,Original colour planner; matching outlined calendar adaptation.
 Icons8 Colour,settings_chart_line.svg,https://github.com/icons8/flat-color-icons/blob/1bf90d5ff118bc6690120ff9fdfe234565b7e414/svg/line_chart.svg,"Original SVG, renamed for icon lookup."
 Icons8 Colour,settings_check.svg,https://github.com/icons8/flat-color-icons/blob/1bf90d5ff118bc6690120ff9fdfe234565b7e414/svg/checkmark.svg,"Original SVG, renamed for icon lookup."
+Icons8 Colour,settings_chevron_left.svg,https://github.com/icons8/windows-10-icons/blob/bb4b59b3cf8fd21b76ea21a45d4a23b497ef3df0/svg/production/chevron_left.svg,Recoloured native outline glyph for Colour pack.
+Icons8 Colour,settings_chevron_right.svg,https://github.com/icons8/windows-10-icons/blob/bb4b59b3cf8fd21b76ea21a45d4a23b497ef3df0/svg/production/chevron_right.svg,Recoloured native outline glyph for Colour pack.
 Icons8 Colour,settings_chip.svg,https://github.com/icons8/flat-color-icons/blob/1bf90d5ff118bc6690120ff9fdfe234565b7e414/svg/electronics.svg,"Original SVG, renamed for icon lookup."
 Icons8 Colour,settings_clipboard_play_outline.svg,https://github.com/icons8/flat-color-icons/blob/1bf90d5ff118bc6690120ff9fdfe234565b7e414/svg/survey.svg,"Original SVG, renamed for ZenOS settings lookup."
 Icons8 Colour,settings_clock_outline.svg,https://github.com/icons8/flat-color-icons/blob/1bf90d5ff118bc6690120ff9fdfe234565b7e414/svg/clock.svg,"Original SVG, renamed for icon lookup."
@@ -224,6 +227,8 @@ Icons8 Colour,settings_dots_grid.svg,https://github.com/icons8/flat-color-icons/
 Icons8 Colour,settings_download.svg,https://github.com/icons8/flat-color-icons/blob/1bf90d5ff118bc6690120ff9fdfe234565b7e414/svg/download.svg,"Original SVG, renamed for ZenPM lookup."
 Icons8 Colour,settings_drag_horizontal_variant.svg,https://github.com/icons8/flat-color-icons/blob/1bf90d5ff118bc6690120ff9fdfe234565b7e414/svg/view_details.svg,"Original SVG, renamed for ZenOS settings lookup."
 Icons8 Colour,settings_draw_pen.svg,https://github.com/icons8/flat-color-icons/blob/1bf90d5ff118bc6690120ff9fdfe234565b7e414/svg/signature.svg,"Original SVG, renamed for ZenOS settings lookup."
+Icons8 Colour,settings_file_cabinet.svg,https://github.com/icons8/flat-color-icons/blob/1bf90d5ff118bc6690120ff9fdfe234565b7e414/svg/file.svg,"Original SVG, renamed for icon lookup."
+Icons8 Colour,settings_file_document_outline.svg,https://github.com/icons8/flat-color-icons/blob/1bf90d5ff118bc6690120ff9fdfe234565b7e414/svg/document.svg,"Original SVG, renamed for ZenOS lookup."
 Icons8 Colour,settings_file_outline.svg,https://github.com/icons8/flat-color-icons/blob/1bf90d5ff118bc6690120ff9fdfe234565b7e414/svg/file.svg,"Original SVG, renamed for ZenOS lookup."
 Icons8 Colour,settings_file_tree.svg,https://github.com/icons8/flat-color-icons/blob/1bf90d5ff118bc6690120ff9fdfe234565b7e414/svg/tree_structure.svg,"Original SVG, renamed for ZenOS settings lookup."
 Icons8 Colour,settings_flash.svg,https://github.com/icons8/flat-color-icons/blob/1bf90d5ff118bc6690120ff9fdfe234565b7e414/svg/flash_on.svg,"Original SVG, renamed for icon lookup."
@@ -243,8 +248,10 @@ Icons8 Colour,settings_history.svg,https://github.com/icons8/flat-color-icons/bl
 Icons8 Colour,settings_home_variant.svg,https://github.com/icons8/flat-color-icons/blob/1bf90d5ff118bc6690120ff9fdfe234565b7e414/svg/home.svg,"Original SVG, renamed for icon lookup."
 Icons8 Colour,settings_image_filter_hdr.svg,https://github.com/icons8/flat-color-icons/blob/1bf90d5ff118bc6690120ff9fdfe234565b7e414/svg/landscape.svg,"Original SVG, renamed for ZenOS settings lookup."
 Icons8 Colour,settings_image_multiple_outline.svg,https://github.com/icons8/flat-color-icons/blob/1bf90d5ff118bc6690120ff9fdfe234565b7e414/svg/grid.svg,"Original SVG, renamed for icon lookup."
+Icons8 Colour,settings_incognito.svg,https://github.com/icons8/windows-10-icons/blob/bb4b59b3cf8fd21b76ea21a45d4a23b497ef3df0/svg/production/spy.svg,Recoloured native outline glyph for Colour pack.
 Icons8 Colour,settings_keyboard.svg,https://github.com/icons8/windows-10-icons/blob/bb4b59b3cf8fd21b76ea21a45d4a23b497ef3df0/svg/production/keyboard.svg,Recoloured native outline glyph for Colour pack.
 Icons8 Colour,settings_lightning_bolt.svg,https://github.com/icons8/flat-color-icons/blob/1bf90d5ff118bc6690120ff9fdfe234565b7e414/svg/flash_on.svg,"Original SVG, renamed for icon lookup."
+Icons8 Colour,settings_link.svg,https://github.com/icons8/flat-color-icons/blob/1bf90d5ff118bc6690120ff9fdfe234565b7e414/svg/link.svg,"Original SVG, renamed for ZenOS settings lookup."
 Icons8 Colour,settings_lock.svg,https://github.com/icons8/flat-color-icons/blob/1bf90d5ff118bc6690120ff9fdfe234565b7e414/svg/lock.svg,"Original SVG, renamed for icon lookup."
 Icons8 Colour,settings_magnify.svg,https://github.com/icons8/flat-color-icons/blob/1bf90d5ff118bc6690120ff9fdfe234565b7e414/svg/search.svg,"Original SVG, renamed for icon lookup."
 Icons8 Colour,settings_memory.svg,https://github.com/icons8/flat-color-icons/blob/1bf90d5ff118bc6690120ff9fdfe234565b7e414/svg/sim_card_chip.svg,"Original SVG, renamed for ZenOS settings lookup."
@@ -260,6 +267,7 @@ Icons8 Colour,settings_refresh.svg,https://github.com/icons8/flat-color-icons/bl
 Icons8 Colour,settings_restart.svg,https://github.com/icons8/flat-color-icons/blob/1bf90d5ff118bc6690120ff9fdfe234565b7e414/svg/refresh.svg,"Original SVG, renamed for icon lookup."
 Icons8 Colour,settings_restore.svg,https://github.com/icons8/flat-color-icons/blob/1bf90d5ff118bc6690120ff9fdfe234565b7e414/svg/undo.svg,"Original SVG, renamed for ZenOS lookup."
 Icons8 Colour,settings_selection.svg,https://github.com/icons8/windows-10-icons/blob/bb4b59b3cf8fd21b76ea21a45d4a23b497ef3df0/svg/production/crop.svg,Recoloured native outline glyph for Colour pack.
+Icons8 Colour,settings_send.svg,https://github.com/icons8/flat-color-icons/blob/1bf90d5ff118bc6690120ff9fdfe234565b7e414/svg/share.svg,"Original SVG, renamed for icon lookup."
 Icons8 Colour,settings_sleep.svg,https://github.com/icons8/windows-10-icons/blob/bb4b59b3cf8fd21b76ea21a45d4a23b497ef3df0/svg/production/bed.svg,Recoloured native outline glyph for Colour pack.
 Icons8 Colour,settings_sort_alphabetical_ascending.svg,https://github.com/icons8/flat-color-icons/blob/1bf90d5ff118bc6690120ff9fdfe234565b7e414/svg/alphabetical_sorting_az.svg,"Original SVG, renamed for ZenOS settings lookup."
 Icons8 Colour,settings_sort_alphabetical_descending.svg,https://github.com/icons8/flat-color-icons/blob/1bf90d5ff118bc6690120ff9fdfe234565b7e414/svg/alphabetical_sorting_za.svg,"Original SVG, renamed for ZenOS lookup."
@@ -284,6 +292,7 @@ Icons8 Colour,settings_weather_night.svg,https://github.com/icons8/windows-10-ic
 Icons8 Colour,settings_weather_sunny.svg,https://github.com/icons8/flat-color-icons/blob/1bf90d5ff118bc6690120ff9fdfe234565b7e414/svg/idea.svg,"Original SVG, renamed for ZenOS settings lookup."
 Icons8 Colour,settings_widgets.svg,https://github.com/icons8/flat-color-icons/blob/1bf90d5ff118bc6690120ff9fdfe234565b7e414/svg/puzzle.svg,"Original SVG, renamed for ZenOS settings lookup."
 Icons8 Colour,settings_wifi.svg,https://github.com/xZenLabs/icons8-icon-pack,ZenLabs supplementary Wi-Fi arcs with signal-level and security variants.
+Icons8 Colour,settings_wifi_off.svg,https://github.com/xZenLabs/icons8-icon-pack,Wi-Fi artwork with a diagonal line through it for Wi-Fi off.
 Icons8 Colour,share.svg,https://github.com/icons8/flat-color-icons/blob/1bf90d5ff118bc6690120ff9fdfe234565b7e414/svg/share.svg,"Original SVG, renamed for icon lookup."
 Icons8 Colour,skip_left.svg,https://github.com/icons8/flat-color-icons/blob/1bf90d5ff118bc6690120ff9fdfe234565b7e414/svg/previous.svg,"Original SVG, renamed for icon lookup."
 Icons8 Colour,skip_right.svg,https://github.com/icons8/flat-color-icons/blob/1bf90d5ff118bc6690120ff9fdfe234565b7e414/svg/next.svg,"Original SVG, renamed for icon lookup."
@@ -556,12 +565,15 @@ Icons8 Mono,settings_book.svg,https://github.com/icons8/flat-color-icons/blob/1b
 Icons8 Mono,settings_book_cog_outline.svg,https://github.com/icons8/windows-10-icons/blob/bb4b59b3cf8fd21b76ea21a45d4a23b497ef3df0/svg/production/notebook.svg,"Original SVG, renamed for ZenOS settings lookup."
 Icons8 Mono,settings_book_multiple_outline.svg,https://github.com/icons8/flat-color-icons/blob/1bf90d5ff118bc6690120ff9fdfe234565b7e414/svg/address_book.svg,Adapted book covers into a horizontal stack of three books.
 Icons8 Mono,settings_book_open_variant.svg,https://github.com/icons8/flat-color-icons/blob/1bf90d5ff118bc6690120ff9fdfe234565b7e414/svg/reading.svg,Extracted open book; removed reader and centred pages.
+Icons8 Mono,settings_book_outline.svg,https://github.com/icons8/flat-color-icons/blob/1bf90d5ff118bc6690120ff9fdfe234565b7e414/svg/address_book.svg,Removed contact symbol; added page lines and outline counterpart.
 Icons8 Mono,settings_bookshelf.svg,https://github.com/icons8/flat-color-icons/blob/1bf90d5ff118bc6690120ff9fdfe234565b7e414/svg/address_book.svg,Adapted book covers into three upright books on a shelf.
 Icons8 Mono,settings_brush.svg,https://github.com/icons8/windows-10-icons/blob/bb4b59b3cf8fd21b76ea21a45d4a23b497ef3df0/svg/production/brush.svg,"Original SVG, renamed for ZenOS settings lookup."
 Icons8 Mono,settings_bug.svg,https://github.com/xZenLabs/icons8-icon-pack,ZenLabs supplementary ZenPM symbol using the Icons8 palette and outline weight.
 Icons8 Mono,settings_calendar_month_outline.svg,https://github.com/icons8/flat-color-icons/blob/1bf90d5ff118bc6690120ff9fdfe234565b7e414/svg/planner.svg,Original colour planner; matching outlined calendar adaptation.
 Icons8 Mono,settings_chart_line.svg,https://github.com/icons8/windows-10-icons/blob/bb4b59b3cf8fd21b76ea21a45d4a23b497ef3df0/svg/production/bar_chart.svg,"Original SVG, renamed for icon lookup."
 Icons8 Mono,settings_check.svg,https://github.com/icons8/windows-10-icons/blob/bb4b59b3cf8fd21b76ea21a45d4a23b497ef3df0/svg/production/checkmark.svg,"Original SVG, renamed for icon lookup."
+Icons8 Mono,settings_chevron_left.svg,https://github.com/icons8/windows-10-icons/blob/bb4b59b3cf8fd21b76ea21a45d4a23b497ef3df0/svg/production/chevron_left.svg,"Original SVG, renamed for icon lookup."
+Icons8 Mono,settings_chevron_right.svg,https://github.com/icons8/windows-10-icons/blob/bb4b59b3cf8fd21b76ea21a45d4a23b497ef3df0/svg/production/chevron_right.svg,"Original SVG, renamed for icon lookup."
 Icons8 Mono,settings_chip.svg,https://github.com/icons8/flat-color-icons/blob/1bf90d5ff118bc6690120ff9fdfe234565b7e414/svg/electronics.svg,Outlined original chip geometry with a finer stroke to retain pin spacing.
 Icons8 Mono,settings_clipboard_play_outline.svg,https://github.com/icons8/windows-10-icons/blob/bb4b59b3cf8fd21b76ea21a45d4a23b497ef3df0/svg/production/clipboard.svg,"Original SVG, renamed for ZenOS settings lookup."
 Icons8 Mono,settings_clock_outline.svg,https://github.com/icons8/flat-color-icons/blob/1bf90d5ff118bc6690120ff9fdfe234565b7e414/svg/clock.svg,Converted original geometry to black outlines for missing native counterpart.
@@ -576,6 +588,8 @@ Icons8 Mono,settings_division.svg,https://github.com/icons8/windows-10-icons/blo
 Icons8 Mono,settings_dots_grid.svg,https://github.com/icons8/windows-10-icons/blob/bb4b59b3cf8fd21b76ea21a45d4a23b497ef3df0/svg/production/grid.svg,"Original SVG, renamed for icon lookup."
 Icons8 Mono,settings_download.svg,https://github.com/icons8/windows-10-icons/blob/bb4b59b3cf8fd21b76ea21a45d4a23b497ef3df0/svg/production/download.svg,"Original SVG, renamed for ZenPM lookup."
 Icons8 Mono,settings_draw_pen.svg,https://github.com/icons8/windows-10-icons/blob/bb4b59b3cf8fd21b76ea21a45d4a23b497ef3df0/svg/production/pencil.svg,"Original SVG, renamed for ZenOS settings lookup."
+Icons8 Mono,settings_file_cabinet.svg,https://github.com/icons8/windows-10-icons/blob/bb4b59b3cf8fd21b76ea21a45d4a23b497ef3df0/svg/production/file.svg,"Original SVG, renamed for icon lookup."
+Icons8 Mono,settings_file_document_outline.svg,https://github.com/icons8/windows-10-icons/blob/bb4b59b3cf8fd21b76ea21a45d4a23b497ef3df0/svg/production/document.svg,"Original SVG, renamed for ZenOS lookup."
 Icons8 Mono,settings_file_outline.svg,https://github.com/icons8/windows-10-icons/blob/bb4b59b3cf8fd21b76ea21a45d4a23b497ef3df0/svg/production/file.svg,"Original SVG, renamed for ZenOS lookup."
 Icons8 Mono,settings_file_tree.svg,https://github.com/icons8/windows-10-icons/blob/bb4b59b3cf8fd21b76ea21a45d4a23b497ef3df0/svg/production/organization.svg,"Original SVG, renamed for ZenOS settings lookup."
 Icons8 Mono,settings_flash.svg,https://github.com/icons8/windows-10-icons/blob/bb4b59b3cf8fd21b76ea21a45d4a23b497ef3df0/svg/production/electricity.svg,"Original SVG, renamed for icon lookup."
@@ -593,8 +607,10 @@ Icons8 Mono,settings_history.svg,https://github.com/icons8/flat-color-icons/blob
 Icons8 Mono,settings_home_variant.svg,https://github.com/icons8/windows-10-icons/blob/bb4b59b3cf8fd21b76ea21a45d4a23b497ef3df0/svg/production/home.svg,"Original SVG, renamed for icon lookup."
 Icons8 Mono,settings_image_filter_hdr.svg,https://github.com/icons8/windows-10-icons/blob/bb4b59b3cf8fd21b76ea21a45d4a23b497ef3df0/svg/production/picture.svg,"Original SVG, renamed for ZenOS settings lookup."
 Icons8 Mono,settings_image_multiple_outline.svg,https://github.com/icons8/windows-10-icons/blob/bb4b59b3cf8fd21b76ea21a45d4a23b497ef3df0/svg/production/grid.svg,"Original SVG, renamed for icon lookup."
+Icons8 Mono,settings_incognito.svg,https://github.com/icons8/windows-10-icons/blob/bb4b59b3cf8fd21b76ea21a45d4a23b497ef3df0/svg/production/spy.svg,"Original SVG, renamed for icon lookup."
 Icons8 Mono,settings_keyboard.svg,https://github.com/icons8/windows-10-icons/blob/bb4b59b3cf8fd21b76ea21a45d4a23b497ef3df0/svg/production/keyboard.svg,"Original SVG, renamed for ZenOS settings lookup."
 Icons8 Mono,settings_lightning_bolt.svg,https://github.com/icons8/windows-10-icons/blob/bb4b59b3cf8fd21b76ea21a45d4a23b497ef3df0/svg/production/electricity.svg,"Original SVG, renamed for icon lookup."
+Icons8 Mono,settings_link.svg,https://github.com/icons8/flat-color-icons/blob/1bf90d5ff118bc6690120ff9fdfe234565b7e414/svg/link.svg,Recoloured original geometry black for missing native counterpart.
 Icons8 Mono,settings_lock.svg,https://github.com/icons8/windows-10-icons/blob/bb4b59b3cf8fd21b76ea21a45d4a23b497ef3df0/svg/production/lock.svg,"Original SVG, renamed for icon lookup."
 Icons8 Mono,settings_magnify.svg,https://github.com/icons8/windows-10-icons/blob/bb4b59b3cf8fd21b76ea21a45d4a23b497ef3df0/svg/production/search.svg,"Original SVG, renamed for icon lookup."
 Icons8 Mono,settings_memory.svg,https://github.com/icons8/windows-10-icons/blob/bb4b59b3cf8fd21b76ea21a45d4a23b497ef3df0/svg/production/database.svg,"Original SVG, renamed for ZenOS settings lookup."
@@ -610,6 +626,7 @@ Icons8 Mono,settings_refresh.svg,https://github.com/icons8/windows-10-icons/blob
 Icons8 Mono,settings_restart.svg,https://github.com/icons8/windows-10-icons/blob/bb4b59b3cf8fd21b76ea21a45d4a23b497ef3df0/svg/production/refresh.svg,"Original SVG, renamed for icon lookup."
 Icons8 Mono,settings_restore.svg,https://github.com/icons8/windows-10-icons/blob/bb4b59b3cf8fd21b76ea21a45d4a23b497ef3df0/svg/production/undo.svg,"Original SVG, renamed for ZenOS lookup."
 Icons8 Mono,settings_selection.svg,https://github.com/icons8/windows-10-icons/blob/bb4b59b3cf8fd21b76ea21a45d4a23b497ef3df0/svg/production/crop.svg,"Original SVG, renamed for icon lookup."
+Icons8 Mono,settings_send.svg,https://github.com/icons8/windows-10-icons/blob/bb4b59b3cf8fd21b76ea21a45d4a23b497ef3df0/svg/production/share.svg,"Original SVG, renamed for icon lookup."
 Icons8 Mono,settings_sleep.svg,https://github.com/icons8/windows-10-icons/blob/bb4b59b3cf8fd21b76ea21a45d4a23b497ef3df0/svg/production/bed.svg,"Original SVG, renamed for icon lookup."
 Icons8 Mono,settings_sort_alphabetical_ascending.svg,https://github.com/icons8/windows-10-icons/blob/bb4b59b3cf8fd21b76ea21a45d4a23b497ef3df0/svg/production/alphabetical_sorting.svg,"Original SVG, renamed for ZenOS settings lookup."
 Icons8 Mono,settings_sort_alphabetical_descending.svg,https://github.com/icons8/windows-10-icons/blob/bb4b59b3cf8fd21b76ea21a45d4a23b497ef3df0/svg/production/alphabetical_sorting_2.svg,"Original SVG, renamed for ZenOS lookup."
@@ -633,6 +650,7 @@ Icons8 Mono,settings_wallpaper.svg,https://github.com/icons8/windows-10-icons/bl
 Icons8 Mono,settings_weather_night.svg,https://github.com/icons8/windows-10-icons/blob/bb4b59b3cf8fd21b76ea21a45d4a23b497ef3df0/svg/production/moon.svg,"Original SVG, renamed for icon lookup."
 Icons8 Mono,settings_widgets.svg,https://github.com/icons8/windows-10-icons/blob/bb4b59b3cf8fd21b76ea21a45d4a23b497ef3df0/svg/production/puzzle.svg,"Original SVG, renamed for ZenOS settings lookup."
 Icons8 Mono,settings_wifi.svg,https://github.com/xZenLabs/icons8-icon-pack,ZenLabs supplementary Wi-Fi arcs with signal-level and security variants.
+Icons8 Mono,settings_wifi_off.svg,https://github.com/xZenLabs/icons8-icon-pack,Wi-Fi artwork with a diagonal line through it for Wi-Fi off.
 Icons8 Mono,share.svg,https://github.com/icons8/windows-10-icons/blob/bb4b59b3cf8fd21b76ea21a45d4a23b497ef3df0/svg/production/share.svg,"Original SVG, renamed for icon lookup."
 Icons8 Mono,skip_left.svg,https://github.com/icons8/windows-10-icons/blob/bb4b59b3cf8fd21b76ea21a45d4a23b497ef3df0/svg/production/double_left.svg,"Original SVG, renamed for icon lookup."
 Icons8 Mono,skip_right.svg,https://github.com/icons8/windows-10-icons/blob/bb4b59b3cf8fd21b76ea21a45d4a23b497ef3df0/svg/production/double_right.svg,"Original SVG, renamed for icon lookup."

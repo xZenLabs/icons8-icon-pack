@@ -45,7 +45,7 @@ class BuildPacksTest(unittest.TestCase):
             settings_bug sort sort_asc sort_desc sources star star.filled sync_off theme
             title uninstall unverified update upgrade utility verified wallabag wallpaper zen zenpm
         """.split())
-        expected_counts = {"Icons8 Colour": 356, "Icons8 Mono": 349}
+        expected_counts = {"Icons8 Colour": 365, "Icons8 Mono": 358}
         with tempfile.TemporaryDirectory() as temporary:
             output = Path(temporary)
             packs = list(builder.pack_sources(builder.ROOT, output))
