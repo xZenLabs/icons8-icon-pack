@@ -106,6 +106,8 @@ App Launcher, plugin shortcuts, and utility artwork for the icon picker.
 | `app_launcher.svg` | [SVG](Icons8%20Colour/launcher/app_launcher.svg) | [SVG](Icons8%20Mono/launcher/app_launcher.svg) |
 | `avatar.svg` | [SVG](Icons8%20Colour/launcher/avatar.svg) | [SVG](Icons8%20Mono/launcher/avatar.svg) |
 | `book_closed.svg` | [SVG](Icons8%20Colour/launcher/book_closed.svg) | [SVG](Icons8%20Mono/launcher/book_closed.svg) |
+| `bookorbit.svg` | [SVG](Icons8%20Colour/launcher/bookorbit.svg) | [SVG](Icons8%20Mono/launcher/bookorbit.svg) |
+| `bookorbit.tab.svg` | [SVG](Icons8%20Colour/launcher/bookorbit.tab.svg) | [SVG](Icons8%20Mono/launcher/bookorbit.tab.svg) |
 | `bookshelf.svg` | [SVG](Icons8%20Colour/launcher/bookshelf.svg) | [SVG](Icons8%20Mono/launcher/bookshelf.svg) |
 | `calculator.svg` | [SVG](Icons8%20Colour/launcher/calculator.svg) | [SVG](Icons8%20Mono/launcher/calculator.svg) |
 | `calendar.svg` | [SVG](Icons8%20Colour/launcher/calendar.svg) | [SVG](Icons8%20Mono/launcher/calendar.svg) |
